@@ -2,12 +2,24 @@
 
 On-device computer vision app that detects the queen bee in a hive frame using a YOLOv8 model running locally on the phone — no server, no cloud, no internet required.
 
-<!-- Add a GIF or screenshot here. This is the single most important thing in the README. -->
+<div align="center">
+  <img src="screenshots/app-detection-1.png" width="30%" alt="Detection 1" />
+  <img src="screenshots/app-detection-2.png" width="30%" alt="Detection 2" />
+  <img src="screenshots/app-detection-3.png" width="30%" alt="Detection 3" />
+</div><!-- Add a GIF or screenshot here. This is the single most important thing in the README. -->
 ![Demo](screenshots/demo.gif)
 
 ## Why
 
 Beekeepers inspect frames manually to find the queen — a slow and error-prone task that often stresses the colony. This app automates that first step: point the camera at a frame and get the queen highlighted in real time, fully offline.
+
+## App Interface
+
+The app is fully localized (Serbian/Bosnian) and designed for field use. It handles both the initial empty state and successful detections, providing not just the bounding box and confidence score, but also a text-based description of the queen's location on the frame (e.g., "Center", "Left Side, Middle Height") for easier manual verification.
+
+| Initial State | Successful Detection |
+| :---: | :---: |
+| <img src="screenshots/app-empty.png" width="400" alt="Empty State" /> | <img src="screenshots/app-detection-3.png" width="400" alt="Centered Detection" /> |
 
 ## How it works
 
