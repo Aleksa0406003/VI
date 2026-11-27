@@ -6,8 +6,7 @@ On-device computer vision app that detects the queen bee in a hive frame using a
   <img src="screenshots/app-detection-1.png" width="30%" alt="Detection 1" />
   <img src="screenshots/app-detection-2.png" width="30%" alt="Detection 2" />
   <img src="screenshots/app-detection-3.png" width="30%" alt="Detection 3" />
-</div><!-- Add a GIF or screenshot here. This is the single most important thing in the README. -->
-![Demo](screenshots/demo.gif)
+</div>
 
 ## Why
 
